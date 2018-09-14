@@ -1,4 +1,4 @@
-## # ## ### Welcome to the SportsBook wiki!
+Welcome to the SportsBook wiki!
 
 Well, I was planning on using the ReadMe, but I've found this. Shows how new I am to GitHub!
 
